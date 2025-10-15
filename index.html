@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Project Dashboard</title>
+  <link rel="stylesheet" href="index5.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+<body class="container-fluid bg-secondary ">
+
+<header>
+  <h1 class="text-center">Project Dashboard</h1>
+  <span id="home-link" class="text-primary">Home</span>
+</header>
+
+<nav class="navbar">
+  <div class="container">
+    <div class="navbar-header">
+      <a class="navbar-brand" href="./index.html">WebSite</a>
+    </div>
+    <ul class="nav navbar-nav">
+      <li class="active"> <span id="home-link">Home</span></li>
+      <li>  <button id="show-add-form-btn" >Add New Project</button></li>
+
+      
+    </ul>
+      <div class="form-group">
+        <input type="text" id="search-bar" placeholder="Search projects..." />
+      </div>
+      <button type="submit" class="btn btn-info">Submit</button>
+    </form>
+  </div>
+</nav>
+
+
+
+<div id="main-view" class="center">
+  <div id="projects-grid"></div>
+</div>
+
+<div id="details-view" style="display:none;">
+  <div id="details-card"></div>
+</div>
+
+<div id="add-form-view"  style="display:none;">
+  <h2>Add New Project</h2>
+  <form id="project-form">
+    <div>
+      <label>Project Title:
+        <input type="text" id="project-name"  style="width: fit-content;"required />
+      </label>
+    </div>
+    <div>
+      <label>Description:
+        <textarea id="project-desc"  class="form-control" style="width: max-content;" required></textarea>
+      </label>
+    </div>
+    <h3>Tasks</h3>
+    <div clas="btn-group-horizontal">
+    <div id="tasks-container"></div>
+    <button type="button" id="add-task-btn" class="btn btn-primary active">Add Task</button>
+    <br />
+    <button type="submit" id="add-project-btn " class="btn btn-primary active">Add Project</button>
+    </div>
+  </form>
+</div>
+
+<script src="./index5.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+
+</body>
+</html>
